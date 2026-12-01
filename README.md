@@ -48,9 +48,12 @@
 <img src="./Assets/code-manufacture.gif" alt="Coding GIF" width="500">
 </p>
 
+<!--
 ### Profile Badges
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=SmashedFrenzy16" alt="SmashedFrenzy16" /></a> </p>
+
+-->
 
 ### Tools That I Use
 
@@ -100,12 +103,14 @@
 
 [![An image of @smashedfrenzy16's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/smashedfrenzy16)](https://holopin.io/@smashedfrenzy16)
 
+<!--
+
 <h3>Most Used Languages (by number of commits):</h3>
 <p align="center">
 	<a href="https://profile.codersrank.io/user/SmashedFrenzy16#Tech%20Skills">
 		<img width="900em" src="https://cr-skills-chart-widget.azurewebsites.net/api/api?username=SmashedFrenzy16&padding=15&labels=true&legend=true&tooltip=true&max-labels=36&branding=false&skills=C,C%23,C%2B%2B,CSS,HTML,Java,JavaScript,Jupyter%20Notebook,PHP,Python,R,Ruby,Rust,SCSS,SQL,Scala,Shell,TSQL,TypeScript,Vue&show-other-skills=true&bg=white">
 	</a>
-  
+-->  
 <!--![SmashedFrenzy16's GiHub languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SmashedFrenzy16&text_color=586069&layout=compact&hide_border=true&title_color=0366d6&count_private=true&include_all_commits=true&theme=tokyonight&show_icons=true)-->
 	
 ### Quotes By Famous Developers!
@@ -116,13 +121,9 @@
 
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
-### Latest News from SmashedFrenzy16 and NetFruit Technologies
+### Latest News from SmashedFrenzy16
 
-What's New: donutOS will be breaking the surface soon, so be ready for it by following NetFruit Technologies on all platforms for the latest updates!
-
-Note: I am starting Godot Game Engine projects and developing games in general.
-
-Another Note: I will start uploading scripts in the near future related to IoT and other cool things relating to all kinds of projects! So stay tuned and follow me for any updates!
+You're all up to date!
 	
 <!--<p><a href="https://twitter.com/SmashedFrenzy16"><img src="https://github-readme-twitter.gazf.vercel.app/api?id=SmashedFrenzy16&amp;layout=wide" alt="github-readme-twitter"></a></p>-->
 
@@ -152,9 +153,12 @@ Another Note: I will start uploading scripts in the near future related to IoT a
   
 ![Under construction](https://user-images.githubusercontent.com/282759/84681715-8c7cb580-af02-11ea-85a4-05d069c72121.gif)
 
+<!--
 You are visitor number:
 
 ![Visitor Count](https://profile-counter.glitch.me/SmashedFrenzy16/count.svg)
+
+-->
 
 <div align="center">
   
