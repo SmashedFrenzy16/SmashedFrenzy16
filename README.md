@@ -2,7 +2,7 @@
 
 <div id="header">
   <h2>
-    Hi Everyone, Welcome To My Personal GitHub Profile!
+    Hi everyone, welcome to my personal GitHub profile!
     <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
 </div> 
 
@@ -26,7 +26,7 @@
 <img align="center" src="http://github-readme-streak-stats.herokuapp.com?user=SmashedFrenzy16&theme=dark&&fire=DD2727&border=DD2727&ring=DD2727&currStreakLabel=DD2727"/>-->
 <!--<img width="400em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SmashedFrenzy16&text_color=586069&layout=compact&hide_border=true&title_color=0366d6&count_private=true&include_all_commits=true&theme=tokyonight&show_icons=true"/>-->
 
-### About Me
+### About me
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=100&vCenter=true&width=435&lines=Eager+Python+and+C%2B%2B+Developer;Full-Stack+Developer;6%2B+years+of+programming+experience" alt="Typing SVG" /></a>
 
@@ -55,15 +55,15 @@
 
 -->
 
-### Tools That I Use
+### Tools that I use
 
-#### Softwares and Technologies
+#### Software and technologies
 
 <code><img width="10%" src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-ar21~bgwhite.svg"></code>
 <code><img width="10%" src="https://www.vectorlogo.zone/logos/github/github-ar21~bgwhite.svg"></code>
 <code><img width="10%" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21~bgwhite.svg"></code>
 
-#### Programming Languages
+#### Programming languages
 
 
 <code><img width="10%" src="https://www.vectorlogo.zone/logos/python/python-ar21~bgwhite.svg"></code>
