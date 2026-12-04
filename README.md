@@ -13,7 +13,7 @@
 [![GitHub Followers](https://img.shields.io/github/followers/SmashedFrenzy16?label=Follow&style=social)](https://github.com/SmashedFrenzy16)
 [![Twitter](https://img.shields.io/twitter/url/https/twitter.com/SmashedFrenzy16.svg?style=social&label=Follow%20%40SmashedFrenzy16)](https://twitter.com/SmashedFrenzy16)
 ![GitHub Stars](https://img.shields.io/github/stars/SmashedFrenzy16?affiliations=OWNER%2CCOLLABORATOR%2CORGANIZATION_MEMBER&style=social&label=Star)
-[![Youtube Subscribers](https://img.shields.io/youtube/channel/subscribers/UCYgonjsSvGmJVyNaA4uki8Q?label=Subscribe&style=social)](https://www.youtube.com/channel/UCYgonjsSvGmJVyNaA4uki8Q?sub_confirmation=1)
+<!--[![Youtube Subscribers](https://img.shields.io/youtube/channel/subscribers/UCYgonjsSvGmJVyNaA4uki8Q?label=Subscribe&style=social)](https://www.youtube.com/channel/UCYgonjsSvGmJVyNaA4uki8Q?sub_confirmation=1)-->
 [![Gmail](https://img.shields.io/badge/-smashedfrenzy16@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:smashedfrenzy16@gmail.com)](mailto:smashedfrenzy16@gmail.com)
 
 <!--
@@ -40,7 +40,7 @@
 - ✨ I’m looking for the best programming opportunities on GitHub, as well as contributing to common GitHub repos and projects.
 - 🤔 I’m looking for help with ethical hacking and machine learning.
 - 💬 Ask me about how to make attractive profile READMEs; how to code in Python, C++, C#; how to effectively use GitHub in general and even more, which can be found on my sponsors profile! I might be able to help you.
-- 📫 How to reach me: On [GitHub](https://github.com/SmashedFrenzy16), [X (Twitter)](https://x.com/SmashedFrenzy16), [Google+](https://plus.google.com/+SmashedFrenzy16) and [Email](mailto:smashedfrenzy16@gmail.com)
+- 📫 How to reach me: On [GitHub](https://github.com/SmashedFrenzy16), [X (Twitter)](https://x.com/SmashedFrenzy16) and [Email](mailto:smashedfrenzy16@gmail.com)
 - 😄 Pronouns: He/him
 - ⚡ Fun fact: My favourite programming language is Python!
 
